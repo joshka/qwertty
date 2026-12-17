@@ -1,2 +1,2 @@
-#! direction=terminal-to-host origin=capture:foot-1.16.2 date=2026-07-12
-\e]17;rgb:2424/2424/2424\e\\
+#! direction=terminal-to-host origin=capture:foot-1.25.0 date=2026-12-17
+\e]17;rgb:0000/0000/0000\e\\

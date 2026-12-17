@@ -46,3 +46,9 @@ for the upstream development-preferences/practice repo instead of only patching 
 
 Do not add terminal implementation code without an issue or plan that names the user behavior,
 scope, validation, and documentation layer for the change.
+
+## GitHub Actions
+
+- GitHub Actions are locked in `.github/workflows/actions.lock`. After changing any `uses:`, run
+  `gh actions-lock` and commit both files. See `docs/github-actions.md`. Never edit or delete the
+  lockfile by hand.

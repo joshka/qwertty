@@ -39,7 +39,7 @@ jobs:
           - correlator_properties
     steps:
       - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
       - name: Install nightly Rust
@@ -47,7 +47,7 @@ jobs:
         with:
           toolchain: nightly
       - name: Install cargo-fuzz
-        uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 # v2.90.5
+        uses: taiki-e/install-action@v2.90.5
         with:
           tool: cargo-fuzz
       - name: Cache Rust build artifacts
@@ -56,7 +56,7 @@ jobs:
       # corpus) and restore-keys pulls the most recent prior corpus. The corpus directory is
       # gitignored; this cache is its only persistence between scheduled runs.
       - name: Restore fuzz corpus
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        uses: actions/cache@v6.1.0
         with:
           path: fuzz/corpus/${{ matrix.target }}
           key: fuzz-corpus-${{ matrix.target }}-${{ github.run_id }}
@@ -68,7 +68,7 @@ jobs:
       # this upload the deterministic repro would be lost when the runner is discarded.
       - name: Upload crash artifacts
         if: failure()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: fuzz-artifacts-${{ matrix.target }}
           path: fuzz/artifacts/${{ matrix.target }}/

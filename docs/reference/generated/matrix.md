@@ -13,11 +13,11 @@ Captured:
 
 - **alacritty** (alacritty 0.17.0 (94e7c88), pty-headless) — 2026-07-12T14:52:35Z
 - **betamax** (libghostty, pty-headless) — 2026-07-12T14:52:04Z
-- **foot** (foot(1.16.2), pty-headless) — 2026-07-12T23:04:31Z
+- **foot** (foot(1.25.0), pty-headless) — 2026-12-17T11:40:31Z
 - **kitty** (kitty(0.39.1), pty-headless) — 2026-07-12T14:51:17Z
 - **tmux** (tmux 3.7b, pty-headless) — 2026-07-12T14:51:52Z
 - **wezterm** (WezTerm 20240203-110809-5046fc22, pty-headless) — 2026-07-12T14:52:49Z
-- **xterm** (XTerm(390), pty-headless) — 2026-07-12T23:04:40Z
+- **xterm** (XTerm(407), pty-headless) — 2026-12-17T11:40:41Z
 
 ## Legend
 
@@ -34,7 +34,7 @@ Captured:
 | Sequence | id | alacritty | betamax | foot | kitty | tmux | wezterm | xterm |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DSR: Query Cursor Position | `csi.dsr.cursor_position` | supported (6) | supported (6) | supported (6) | supported (6) | supported (6) | supported (6) | supported (6) |
-| DA1: Query Primary Device Attributes | `csi.da.primary` | supported (5) | supported (9) | supported (11) | supported (7) | supported (9) | supported (16) | supported (35) |
+| DA1: Query Primary Device Attributes | `csi.da.primary` | supported (5) | supported (9) | supported (17) | supported (7) | supported (9) | supported (16) | supported (32) |
 | DA2: Query Secondary Device Attributes | `csi.da.secondary` | supported (12) | supported (9) | supported (14) | supported (13) | supported (10) | supported (11) | supported (12) |
 | DA3: Query Tertiary Device Attributes | `csi.da.tertiary` | no-reply | supported (14) | supported (14) | no-reply | no-reply | supported (14) | supported (14) |
 | DSR: Query Terminal Status | `csi.dsr.status` | supported (4) | supported (4) | supported (4) | supported (4) | supported (4) | supported (4) | supported (4) |
@@ -91,7 +91,7 @@ Captured:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Query Foreground Color | `osc.10.foreground_query` | supported (25) | no-reply | supported (25) | supported (25) | no-reply | supported (25) | supported (25) |
 | Query Background Color | `osc.11.background_query` | supported (25) | no-reply | supported (25) | supported (25) | no-reply | supported (25) | supported (25) |
-| Query Cursor Color | `osc.12.cursor_query` | no-reply | no-reply | supported (19) | supported (25) | no-reply | supported (25) | supported (25) |
+| Query Cursor Color | `osc.12.cursor_query` | no-reply | no-reply | supported (25) | supported (25) | no-reply | supported (25) | supported (25) |
 | Query Palette Color | `osc.4.palette_query` | supported (26) | no-reply | supported (26) | supported (26) | no-reply | supported (26) | supported (26) |
 | Query Special Color | `osc.5.special_query` | no-reply | no-reply | no-reply | no-reply | no-reply | no-reply | supported (26) |
 | Query Pointer Foreground Color | `osc.13.pointer_foreground_query` | no-reply | no-reply | no-reply | no-reply | no-reply | no-reply | supported (25) |

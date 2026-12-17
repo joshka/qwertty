@@ -1,9 +1,9 @@
 {
   "identity": {
-    "da1_escaped": "\\e[?62;4;22c",
+    "da1_escaped": "\\e[?62;4;22;28;52c",
     "target": "foot",
-    "version": "foot(1.16.2)",
-    "xtversion_escaped": "\\eP>|foot(1.16.2)\\e\\\\"
+    "version": "foot(1.25.0)",
+    "xtversion_escaped": "\\eP>|foot(1.25.0)\\e\\\\"
   },
   "query_id": "csi.xtwinops.text_area_pixels",
   "reply_escaped": "\\e[4;689;1272t",
@@ -11,5 +11,5 @@
   "reply_len": 13,
   "status": "answered",
   "target": "foot",
-  "timestamp": "2026-07-12T23:04:31Z"
+  "timestamp": "2026-12-17T11:40:31Z"
 }

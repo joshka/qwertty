@@ -1,9 +1,9 @@
 {
   "identity": {
-    "da1_escaped": "\\e[?64;1;2;6;9;15;16;17;18;21;22;28c",
+    "da1_escaped": "\\e[?64;1;2;6;9;15;17;18;21;22;28c",
     "target": "xterm",
-    "version": "XTerm(390)",
-    "xtversion_escaped": "\\eP>|XTerm(390)\\e\\\\"
+    "version": "XTerm(407)",
+    "xtversion_escaped": "\\eP>|XTerm(407)\\e\\\\"
   },
   "query_id": "osc.19.highlight_foreground_query",
   "reply_escaped": "\\e]19;rgb:ffff/ffff/ffff\\e\\\\",
@@ -11,5 +11,5 @@
   "reply_len": 25,
   "status": "answered",
   "target": "xterm",
-  "timestamp": "2026-07-12T23:04:40Z"
+  "timestamp": "2026-12-17T11:40:41Z"
 }

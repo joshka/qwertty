@@ -1,15 +1,15 @@
 {
   "identity": {
-    "da1_escaped": "\\e[?62;4;22c",
+    "da1_escaped": "\\e[?62;4;22;28;52c",
     "target": "foot",
-    "version": "foot(1.16.2)",
-    "xtversion_escaped": "\\eP>|foot(1.16.2)\\e\\\\"
+    "version": "foot(1.25.0)",
+    "xtversion_escaped": "\\eP>|foot(1.25.0)\\e\\\\"
   },
   "query_id": "osc.12.cursor_query",
-  "reply_escaped": "\\e]12;rgb:00/00/00\\e\\\\",
+  "reply_escaped": "\\e]12;rgb:0000/0000/0000\\e\\\\",
   "reply_id": "osc.12.cursor_report",
-  "reply_len": 19,
+  "reply_len": 25,
   "status": "answered",
   "target": "foot",
-  "timestamp": "2026-07-12T23:04:31Z"
+  "timestamp": "2026-12-17T11:40:31Z"
 }

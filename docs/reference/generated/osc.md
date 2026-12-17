@@ -125,7 +125,7 @@ Asks the terminal to report its current text-cursor color.
 - Responds with: `osc.12.cursor_report`
 - References: [XTerm Control Sequences (invisible-island)](https://www.invisible-island.net/xterm/ctlseqs/ctlseqs.html) (retrieved 2026-07-06)
 - Fixtures: [`fixtures/osc/cursor_query.seq`](../../../fixtures/osc/cursor_query.seq)
-- Conformance: alacritty no-reply; betamax no-reply; foot supported (19); kitty supported (25); tmux no-reply; wezterm supported (25); xterm supported (25)
+- Conformance: alacritty no-reply; betamax no-reply; foot supported (25); kitty supported (25); tmux no-reply; wezterm supported (25); xterm supported (25)
 
 ## Cursor Color Report (`osc.12.cursor_report`)
 

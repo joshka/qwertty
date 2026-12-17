@@ -563,7 +563,7 @@ Primary device attributes identify broad terminal class and feature flags.
 - Responds with: `csi.da.primary_report`
 - References: [XTerm Control Sequences (invisible-island)](https://www.invisible-island.net/xterm/ctlseqs/ctlseqs.html) (retrieved 2026-07-06)
 - Fixtures: [`fixtures/ecma48/csi_da_primary_query.seq`](../../../fixtures/ecma48/csi_da_primary_query.seq)
-- Conformance: alacritty supported (5); betamax supported (9); foot supported (11); kitty supported (7); tmux supported (9); wezterm supported (16); xterm supported (35)
+- Conformance: alacritty supported (5); betamax supported (9); foot supported (17); kitty supported (7); tmux supported (9); wezterm supported (16); xterm supported (32)
 
 ## DA1: Primary Device Attributes Report (`csi.da.primary_report`)
 

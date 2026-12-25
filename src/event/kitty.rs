@@ -156,7 +156,7 @@ fn decode_legacy_functional(params: &ControlParams) -> Option<KeyEvent> {
     // A bare arrow with no modifier group is the parity arrow path's job (handled by the parent
     // module); declining it here keeps one sequence from producing two events. A modified arrow, or
     // a Home/End/F form, decodes here.
-    if matches!(final_byte, b'A' | b'B' | b'C' | b'D') && !has_modifier_group {
+    if matches!(final_byte, b'A'..=b'D') && !has_modifier_group {
         return None;
     }
 

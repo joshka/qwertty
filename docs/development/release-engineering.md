@@ -17,7 +17,7 @@ an adoption checklist.
 
 ## Supply-chain security
 
-- **Pin every GitHub Action to a full commit SHA** with a `# vX.Y` comment; dependabot bumps them.
+- **Pin every GitHub Action to a full commit SHA** with a `# vX.Y` comment; Renovate bumps them.
 - **`permissions: {}`** at each workflow's top level; grant the minimum per job.
 - **zizmor** (`zizmorcore/zizmor-action`) scans the workflows themselves; SARIF to the security tab.
 - **CodeQL** (Rust extractor, `+security-extended`) on push/PR and a weekly schedule.
@@ -26,8 +26,7 @@ an adoption checklist.
 
 ## Dependency hygiene
 
-- **dependabot** (`.github/dependabot.yml`): `cargo` + `github-actions`, weekly, 7-day cooldown,
-  grouped, PR limit.
+- **Renovate** (`.github/renovate.json`): `cargo` + `github-actions`, 7-day cooldown, grouped.
 - **cargo-minimal-versions** (`--direct --all-features`) proves the Cargo.toml lower bounds compile.
 - **cargo-machete** (fast, stable) for unused dependencies; cargo-udeps optional.
 - **cargo-semver-checks** gates PRs against accidental breaking changes.
@@ -99,7 +98,7 @@ sessions never merge release PRs or dispatch the release workflow.
 ## Adoption checklist (for a new library)
 
 1. Add `LICENSE-MIT` + `LICENSE-APACHE`; set `license = "MIT OR Apache-2.0"`.
-2. Copy `deny.toml`, `typos.toml`, `dependabot.yml`, `rust-toolchain.toml`, `.editorconfig`,
+2. Copy `deny.toml`, `typos.toml`, `.github/renovate.json`, `rust-toolchain.toml`, `.editorconfig`,
    `bacon.toml`, `tombi.toml`, `clippy.toml` from an existing library; adjust the typos allow-list.
 3. Copy the CI workflows (ci / zizmor / codeql / release-plz), keeping actions SHA-pinned and
    `permissions: {}`; add the project's own jobs (fuzz, cross, etc.).

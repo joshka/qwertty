@@ -37,7 +37,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install mdbook
-        uses: taiki-e/install-action@v2.90.18
+        uses: taiki-e/install-action@v2.91.4
         with:
           tool: mdbook
       - name: Configure GitHub Pages
@@ -47,7 +47,7 @@ jobs:
           bash scripts/build_site.sh
           mdbook build site
       - name: Upload the site artifact
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: site/book
 

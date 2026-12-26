@@ -8,7 +8,7 @@ workflows:
         - 'actions/upload-artifact@v7.0.2'
         - 'bnjbvr/cargo-machete@v0.10.1'
         - 'dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31'
-        - 'swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926'
+        - 'swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         - 'taiki-e/install-action@v2.91.4'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
@@ -18,7 +18,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
         - 'dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31'
-        - 'swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926'
+        - 'swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         - 'taiki-e/install-action@v2.91.4'
     '.github/workflows/pages.yml':
         - 'actions/checkout@v7.0.1'
@@ -110,9 +110,9 @@ dependencies:
         commit: 'sha1-59144859caf016f8b817a2ac9b051578729173c4'
         owner_id: 188756284
         repo_id: 735058483
-    'swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926':
-        ref: 'master'
-        commit: 'sha1-df37377b3192c40600c03a34012e0a8131f55926'
+    'swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0':
+        ref: 'v2.9.3'
+        commit: 'sha1-d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         owner_id: 580492
         repo_id: 298565987
     'taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a':

@@ -91,7 +91,7 @@ jobs:
           toolchain: stable
           components: clippy
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Clippy (workspace, all features)
         run: cargo clippy --workspace --all-features --all-targets -- -D warnings
       # Default-feature clippy. The all-targets, all-features pass above compiles the library with
@@ -115,7 +115,7 @@ jobs:
         with:
           toolchain: stable
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Docs (workspace, all features)
         run: RUSTDOCFLAGS="-D warnings" cargo doc --workspace --all-features --no-deps
       # Default-feature docs. The all-features run above hides default-feature doc breakage (for
@@ -198,7 +198,7 @@ jobs:
         with:
           tool: cargo-minimal-versions,cargo-hack
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Check minimal versions
         run: cargo minimal-versions check --direct --workspace --all-features
 
@@ -224,7 +224,7 @@ jobs:
         with:
           tool: cargo-semver-checks
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       # Pre-publish tolerance: with no crates.io baseline yet, cargo-semver-checks errors with
       # "not found in registry". Treat that one case as a skip so the gate is green until the first
       # publish, after which the real baseline comparison kicks in automatically. All other
@@ -257,7 +257,7 @@ jobs:
         with:
           toolchain: "1.85"
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Build on MSRV
         run: cargo build --workspace --all-features
       - name: Test on MSRV
@@ -278,7 +278,7 @@ jobs:
         with:
           toolchain: stable
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Test
         run: cargo test --workspace --all-features
       - name: Test examples
@@ -322,7 +322,7 @@ jobs:
         with:
           toolchain: stable
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Install foot, xterm, sway, Xvfb
         run: |
           sudo apt-get update
@@ -394,7 +394,7 @@ jobs:
         with:
           tool: cargo-fuzz
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Fuzz reconstruction
         run: cargo +nightly fuzz run syntax_reconstruction --target x86_64-unknown-linux-gnu -- -max_total_time=30 -rss_limit_mb=1024
       - name: Fuzz split-equivalence
@@ -424,7 +424,7 @@ jobs:
           toolchain: stable
           components: clippy
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Test (platform-neutral core)
         # Unit and integration tests only, not doctests: the reference-doc examples exercise the
         # Unix-only session API (`TerminalSession::open`, `restore_handle`, …), which does not exist
@@ -459,7 +459,7 @@ jobs:
           toolchain: stable
           targets: x86_64-pc-windows-msvc, wasm32-unknown-unknown
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       - name: Check Windows target
         run: cargo clippy -p qwertty --target x86_64-pc-windows-msvc -- -D warnings
       # The default-feature clippy above does not compile the Windows async session driver, which

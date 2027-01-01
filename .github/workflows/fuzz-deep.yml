@@ -51,7 +51,7 @@ jobs:
         with:
           tool: cargo-fuzz
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@df37377b3192c40600c03a34012e0a8131f55926 # v2
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
       # Cache entries are immutable, so the key is unique per run (always saves the grown
       # corpus) and restore-keys pulls the most recent prior corpus. The corpus directory is
       # gitignored; this cache is its only persistence between scheduled runs.
